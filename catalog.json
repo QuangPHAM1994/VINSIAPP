@@ -81,17 +81,20 @@
       "id": "vdh",
       "name": "VINSI DOCHUB",
       "tagline": "Quản lý và tra cứu tài liệu",
-      "description": "VINSI DOCHUB: phần mềm quản lý và tra cứu tài liệu của VINSI.",
-      "hint": null,
-      "version": "1.1.0",
-      "released": "2026-11-20",
+      "description": "VINSI DOCHUB: phần mềm quản lý và rà soát bộ hồ sơ văn bản của VINSI. Cần .NET 8 Desktop Runtime x64.",
+      "hint": "Cần .NET 8 Desktop Runtime (x64).",
+      "version": "1.2.0",
+      "released": "2026-11-22",
       "notes": [
-        "VDH 1.1",
-        "Cap nhat phan mem VINSI DOCHUB V1.1"
+        "Quet, ra soat, chinh ta chay tren noi dung dang sua",
+        "Chinh ta theo ngu canh, Soat ky bang AI",
+        "Doi ten ho so, pham vi ra soat, Lich su ban luu on dinh",
+        "Mo lai van ban dung vi tri dang doc",
+        "Kiem tra cap nhat trong phan mem"
       ],
-      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vdh-v1.1.0/VDH_Setup_1.1.0.exe",
-      "sha256": "fe8607913aafb8f155c2767474a831079446b5c93278ef91ab18240771ba4b84",
-      "size": 96261632,
+      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vdh-v1.2.0/VDH_Setup_1.2.0.exe",
+      "sha256": "392128444416d5128949b0993f548b2d13895172e55cd3f24cbb2dbac77ac86d",
+      "size": 46875136,
       "uninstallKey": "VINSI_VDH",
       "exe": "VINSI DOCHUB.exe",
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vdh.png"
@@ -115,5 +118,5 @@
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/edgeround.png"
     }
   ],
-  "updated": "2026-11-20T15:49:17Z"
+  "updated": "2026-11-22T13:48:12Z"
 }
