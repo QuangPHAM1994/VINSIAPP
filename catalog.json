@@ -46,14 +46,14 @@
       "tagline": "Thống kê cốt thép & thép hình",
       "description": "Thống kê cốt thép, thép hình, bản mã, bu lông; nhập nhanh cấu kiện, vẽ triển khai thép vào AutoCAD, xuất Excel. Chạy độc lập hoặc plugin (lệnh VSQ).",
       "hint": null,
-      "version": "1.2.0",
-      "released": "2026-12-02",
+      "version": "1.3.0",
+      "released": "2026-12-05",
       "notes": [
-        "VQS 1.2"
+        "VQS 1.3"
       ],
-      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vqs-v1.2.0/VQS_Setup_1.2.0.exe",
-      "sha256": "f5e457469007e1cef4e7d27071582657cffb70ce0fd5e8a74293c4203b587eb1",
-      "size": 77420032,
+      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vqs-v1.3.0/VQS_Setup_1.3.0.exe",
+      "sha256": "519ea1d5299cef565b3a598f91da629e87251853be1f912ae88ba630046d239b",
+      "size": 77767680,
       "uninstallKey": "VINSI_VQS",
       "exe": "VQS.exe",
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vqs.png"
@@ -115,5 +115,5 @@
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/edgeround.png"
     }
   ],
-  "updated": "2026-12-02T03:16:14Z"
+  "updated": "2026-12-05T11:24:16Z"
 }
