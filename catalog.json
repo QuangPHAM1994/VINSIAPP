@@ -113,7 +113,25 @@
       "uninstallKey": "VINSI_EDGEROUND",
       "exe": null,
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/edgeround.png"
+    },
+    {
+      "id": "vit",
+      "name": "VIT – VINSI IMAGES TOOLKIT",
+      "tagline": "Bộ công cụ xử lý hình ảnh",
+      "description": "VINSI Images Toolkit (VIT): bộ công cụ xử lý hình ảnh của VINSI. Cài theo người dùng, không cần quyền Administrator.",
+      "hint": null,
+      "version": "1.0.0",
+      "released": "2026-12-14",
+      "notes": [
+        "Ban V1.0: bo cong cu xu ly hinh anh"
+      ],
+      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vit-v1.0.0/VIT_Setup_1.0.0.exe",
+      "sha256": "62bca639907c45b772c794614b998e483f62689d501e847f47ea5e12217cf30b",
+      "size": 43593574,
+      "uninstallKey": "VINSI Images Toolkit",
+      "exe": null,
+      "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vit.png"
     }
   ],
-  "updated": "2026-12-10T13:27:42Z"
+  "updated": "2026-12-14T15:02:25Z"
 }
