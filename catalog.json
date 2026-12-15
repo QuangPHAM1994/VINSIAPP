@@ -120,18 +120,19 @@
       "tagline": "Bộ công cụ xử lý hình ảnh",
       "description": "VINSI Images Toolkit (VIT): bộ công cụ xử lý hình ảnh của VINSI. Cài theo người dùng, không cần quyền Administrator.",
       "hint": null,
-      "version": "1.0.0",
-      "released": "2026-12-14",
+      "version": "1.1.0",
+      "released": "2026-12-15",
       "notes": [
-        "Ban V1.0: bo cong cu xu ly hinh anh"
+        "VIT 1.1",
+        "Cap nhat VINSI Images Toolkit V1.1"
       ],
-      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vit-v1.0.0/VIT_Setup_1.0.0.exe",
-      "sha256": "62bca639907c45b772c794614b998e483f62689d501e847f47ea5e12217cf30b",
-      "size": 43593574,
+      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vit-v1.1.0/VIT_Setup_1.1.0.exe",
+      "sha256": "f609bbc10fbc5eeeeb04ba0f03991ef83eeee9ae143243ccf616a69abb33317a",
+      "size": 43594984,
       "uninstallKey": "VINSI Images Toolkit",
       "exe": null,
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vit.png"
     }
   ],
-  "updated": "2026-12-14T15:02:25Z"
+  "updated": "2026-12-15T13:56:52Z"
 }
