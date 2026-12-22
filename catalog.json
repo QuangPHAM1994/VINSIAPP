@@ -133,7 +133,28 @@
       "uninstallKey": "VINSI Images Toolkit",
       "exe": null,
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vit.png"
+    },
+    {
+      "id": "vss",
+      "name": "VSS – VINSI STRUCTURE",
+      "tagline": "Mô hình kết cấu BIM, cốt thép, bản vẽ",
+      "description": "VINSI STRUCTURE (VSS): mô hình BIM kết cấu, bố trí thép tự động, bộ bản vẽ tự động, thống kê thép và bê tông, trợ lý AI. Cài theo người dùng, không cần quyền Administrator.",
+      "hint": null,
+      "version": "1.0.0",
+      "released": "2026-12-22",
+      "notes": [
+        "Bản phát hành đầu tiên của VINSI STRUCTURE (VSS)",
+        "Mô hình BIM kết cấu, bố trí thép tự động, bộ bản vẽ tự động",
+        "Thống kê thép và bê tông, trợ lý AI",
+        "Tự cập nhật, in thẳng ra máy in, xuất PDF đúng khổ giấy"
+      ],
+      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v1.0.0/VSS_Setup_1.0.0.exe",
+      "sha256": "d9df3af257d6e6e6baff7606b626a56da5681bf4bfbdd131d5dc9b753321e521",
+      "size": 122699587,
+      "uninstallKey": "aab078e1-29f2-5185-981c-96bd56ee1880",
+      "exe": null,
+      "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vss.png"
     }
   ],
-  "updated": "2026-12-22T01:49:09Z"
+  "updated": "2026-12-22T02:45:11Z"
 }
