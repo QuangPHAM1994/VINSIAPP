@@ -27,15 +27,16 @@
       "tagline": "Plugin in và xuất bản vẽ AutoCAD",
       "description": "Plugin AutoCAD VINSI PLOTTER: in / xuất bản vẽ theo vùng, đánh số, ghi ngày và tên bản vẽ. Gõ lệnh VPA trong AutoCAD để mở bảng điều khiển.",
       "hint": "Mở AutoCAD rồi gõ lệnh VPA.",
-      "version": "1.1.0",
-      "released": "2026-11-14",
+      "version": "2.0.0",
+      "released": "2026-12-22",
       "notes": [
-        "VPA 1.1",
-        "Cap nhat plugin VINSI PLOTTER V1.1"
+        "Nhận diện khung in theo hình chữ nhật (polyline khép kín)",
+        "Bảng xem trước mới: lưới, tìm kiếm, chọn bản in, kéo-thả đổi thứ tự",
+        "Sửa lỗi in gộp PDF khi lẫn khổ giấy ngang/dọc hoặc nhiều Layout"
       ],
-      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vpa-v1.1.0/VPA_Setup_1.1.0.exe",
-      "sha256": "0f8af668b61eeb4ad3d4fb4e6a7637459ffd109edde91df3ea930ac196485508",
-      "size": 928768,
+      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vpa-v2.0.0/VPA_Setup_2.0.0.exe",
+      "sha256": "cf689c853a0b42ebfa5a42c03ae1c276b650ed3663d42d4d1ab1e2b82f7e5f02",
+      "size": 971264,
       "uninstallKey": "VINSI_VPA",
       "exe": null,
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vpa.png"
@@ -134,5 +135,5 @@
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vit.png"
     }
   ],
-  "updated": "2026-12-15T13:56:52Z"
+  "updated": "2026-12-22T01:49:09Z"
 }
