@@ -154,7 +154,26 @@
       "uninstallKey": "aab078e1-29f2-5185-981c-96bd56ee1880",
       "exe": null,
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vss.png"
+    },
+    {
+      "id": "vcs",
+      "name": "VINSI CAD SUITE (VCS)",
+      "tagline": "Bộ công cụ triển khai bản vẽ kiến trúc AutoCAD",
+      "description": "Plugin AutoCAD 2018 - 2026 cho hồ sơ kiến trúc: dim tự động, cửa, cầu thang, mặt cắt, mặt đứng, triển khai WC, lát gạch, nội thất, ký hiệu TCVN và thống kê.",
+      "hint": "Mở AutoCAD, các lệnh nằm ở tab VINSI CAD trên Ribbon.",
+      "version": "1.1.0",
+      "released": "2026-12-24",
+      "notes": [
+        "Bản phát hành VCS 1.1 – bộ công cụ triển khai bản vẽ kiến trúc cho AutoCAD 2018–2026",
+        "Dim tự động, cửa, cầu thang, mặt cắt, mặt đứng, triển khai WC, lát gạch, nội thất, ký hiệu TCVN và thống kê"
+      ],
+      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vcs-v1.1.0/VCS_Setup_1.1.0.exe",
+      "sha256": "7e1a25035cc7f8a9d1e7a17e76ba4ac77e0481266a06fec8ddb9baaf8cbd34d8",
+      "size": 1815040,
+      "uninstallKey": "VINSI_VCS",
+      "exe": null,
+      "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vcs.png"
     }
   ],
-  "updated": "2026-12-22T02:45:11Z"
+  "updated": "2026-12-24T02:04:11Z"
 }
