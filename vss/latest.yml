@@ -1,13 +1,18 @@
-version: 1.0.0
+version: 2.0.0
 files:
-  - url: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v1.0.0/VSS_Setup_1.0.0.exe
-    sha512: FdyegozVP4l9fcpZ9IVx0dhqcViGua72+JcKaVs44bgIPnnybxIbolwDWxZ6k4YUVhMR955eINplXsLsE4WRZg==
-    size: 122699587
-path: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v1.0.0/VSS_Setup_1.0.0.exe
-sha512: FdyegozVP4l9fcpZ9IVx0dhqcViGua72+JcKaVs44bgIPnnybxIbolwDWxZ6k4YUVhMR955eINplXsLsE4WRZg==
+  - url: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.0.0/VSS_Setup_2.0.0.exe
+    sha512: U3g01XjOzRRAiHzmjKDP0S1cGJCAOOWII8iLEFKv33qT4/4k5jvJfcCLhQa83QgytRR7gLBoVrs3pxv4VcaCyw==
+    size: 123285305
+path: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.0.0/VSS_Setup_2.0.0.exe
+sha512: U3g01XjOzRRAiHzmjKDP0S1cGJCAOOWII8iLEFKv33qT4/4k5jvJfcCLhQa83QgytRR7gLBoVrs3pxv4VcaCyw==
 releaseNotes: |
-  VSS 1.0 — bản phát hành đầu tiên.
-  - Mô hình BIM kết cấu, bố trí thép tự động, bộ bản vẽ tự động (danh mục, ghi chú, chi tiết đập đầu cọc).
-  - Thống kê thép và bê tông, trợ lý AI.
-  - Tự cập nhật, in thẳng ra máy in, xuất PDF đúng khổ giấy.
-releaseDate: '2026-12-22T02:42:09.577Z'
+  VSS 2.0
+  - Phân tích, tính toán kết cấu theo TCVN: tải trọng, gió, nội lực, võng, vết nứt, kiểm tra và đề xuất thép dầm, cột, vách, sàn, móng đơn, đài cọc; thuyết minh ba mức.
+  - Mô hình tính riêng dạng thanh và tấm: tự đặt gối, liên kết, chia lưới, tải tập trung, tải đường, tải mặt.
+  - Kết nối AI bên ngoài (Claude Desktop, Claude Code…) để đọc và dựng mô hình.
+  - Trang ghi chú chung tự lập, lấy số liệu từ Thông tin chung của dự án.
+  - Khổ giấy và khung tên mặc định cho cả dự án.
+  - Nối dầm liên tục, tách dầm đơn, thép gia cường riêng từng nhịp.
+  - Đường tham chiếu, ranh giới đất, nhập hai cạnh khi vẽ chữ nhật.
+  - Dự án mới không còn kiểu cấu kiện dựng sẵn; lớp bảo vệ mặc định theo TCVN 5574:2018.
+releaseDate: '2026-12-25T01:15:46.756Z'
