@@ -1,12 +1,16 @@
-version: 2.4.1
+version: 2.4.2
 files:
-  - url: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.4.1/VSS_Setup_2.4.1.exe
-    sha512: ALGWmGeI4uQ5L13sU1ZA8JxhFBR44g6H2QmzqQUZyuwBKmdCVMSud1pL1d8IfuEskU47EUgWwel2bXbryClmwQ==
-    size: 123340318
-path: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.4.1/VSS_Setup_2.4.1.exe
-sha512: ALGWmGeI4uQ5L13sU1ZA8JxhFBR44g6H2QmzqQUZyuwBKmdCVMSud1pL1d8IfuEskU47EUgWwel2bXbryClmwQ==
+  - url: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.4.2/VSS_Setup_2.4.2.exe
+    sha512: mejqE/f3jy63vg2dY1HyCInEVrsMiLUXGMXVfdnVv3OnTIP0zfi9vRY9ZooTIMr2SlwyDJ3Na7UOJKRuI8mS3A==
+    size: 123341917
+path: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.4.2/VSS_Setup_2.4.2.exe
+sha512: mejqE/f3jy63vg2dY1HyCInEVrsMiLUXGMXVfdnVv3OnTIP0zfi9vRY9ZooTIMr2SlwyDJ3Na7UOJKRuI8mS3A==
 releaseNotes: |
-  VSS 2.4.1
+  VSS 2.4.2
+  - Thép tự động cho dầm có thêm mục "Neo, móc, bố trí": kéo suốt hay neo riêng thép dưới, cách neo và chiều dài móc tại gối biên cho lớp trên, lớp dưới.
+  - Mô hình tính tự gom trục: cột, dầm lệch nhau không quá 200 mm dùng chung đường trục và nút, hết đoạn gãy khúc, cột xiên. Mô hình vẽ không đổi. Mô men lệch tâm ở chỗ đã gom không được kể; chỉnh ở ô "Gom trục lệch" (0 = tắt). Dự án cũ nên tính lại.
+
+  Đã có từ 2.4.1
   - Kết nối AI một nút với Antigravity, Codex, Cursor: không phải dán cấu hình, không cần cài Node.js; đổi mã truy cập hay cổng không phải kết nối lại. Ai đã dán cấu hình tay thì bấm "Chuyển sang tự động".
 
   Từ bản 2.4
@@ -20,4 +24,4 @@ releaseNotes: |
   - Tổ hợp tải ghi theo ký hiệu (TH1: 1,1BT + 1,3HT…), xếp nhóm: tổ hợp bao, trường hợp tải, tổ hợp cường độ, tổ hợp tiêu chuẩn.
   - Hộp cập nhật mới: hiện khi mở phần mềm nếu có bản mới, có danh sách thay đổi, chọn cập nhật hoặc bỏ qua.
   - Đang cô lập cấu kiện mà chép, chia, offset hoặc vẽ thêm thì cấu kiện mới hiện luôn.
-releaseDate: '2026-12-25T13:56:37.366Z'
+releaseDate: '2026-12-25T14:38:27.960Z'
