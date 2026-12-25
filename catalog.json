@@ -140,19 +140,19 @@
       "tagline": "Mô hình kết cấu BIM, cốt thép, bản vẽ",
       "description": "VINSI STRUCTURE (VSS): mô hình BIM kết cấu, bố trí thép tự động, bộ bản vẽ tự động, thống kê thép và bê tông, phân tích tính toán theo TCVN, trợ lý AI. Cài theo người dùng, không cần quyền Administrator.",
       "hint": null,
-      "version": "2.1.0",
+      "version": "2.3.0",
       "released": "2026-12-25",
       "notes": [
-        "Cột cấy: thêm vai trò cột chống / cột treo; dự án có cột cấy nên tính lại (dầm đỡ có thể cần thép hoặc tiết diện lớn hơn)",
-        "Kiểm tra lực cắt của cột có kể ảnh hưởng của lực kéo",
-        "Loại cột, dầm, vách, sàn khỏi mô hình tính và đưa vào lại (phím KMH, VMH)",
-        "Sửa phần sàn vươn ra ngoài dầm bị nhận sai trong mô hình tính",
-        "Sửa phím tắt 3 chữ không ăn, menu chuột phải bị đóng ngay khi mở",
-        "Bỏ dự án mẫu"
+        "Bản vẽ gom theo loại hoặc theo từng tầng, có nút Đánh số lại; mỗi tầng có cột có mặt bằng định vị cột riêng",
+        "Dầm tràn khổ giấy tự tách tờ mặt đứng và tờ mặt cắt; tỉ lệ bản vẽ nhập tay được",
+        "Xuất DXF đưa mọi tờ vào Model, mỗi nhóm một hàng; PDF nhẹ hơn nhiều",
+        "Sàn đổ 2 lần, sàn hạ / nâng cốt có hatch và ghi chú; giằng tường, dầm âm sàn thống kê theo tổng chiều dài",
+        "Dầm console có dầm môi: thép dọc kéo tới mặt ngoài; thép gia cường dầm có nút Kéo hết nhịp",
+        "Kiểm thép dầm xét riêng chiều dài từng lớp gia cường: dầm có các lớp dài khác nhau nên tính lại, có thể báo thiếu ở chỗ trước đây không báo"
       ],
-      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.1.0/VSS_Setup_2.1.0.exe",
-      "sha256": "53a203778845da53b33d21b9d738b7696d944f7f0ffea2e68151bf8cc132d989",
-      "size": 123299987,
+      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.3.0/VSS_Setup_2.3.0.exe",
+      "sha256": "8cc99f62f018f5fb1c56aa6a4d75a448ef8cad5086a1f21a82a0b8fb2ec0be06",
+      "size": 123319038,
       "uninstallKey": "aab078e1-29f2-5185-981c-96bd56ee1880",
       "exe": null,
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vss.png"
@@ -177,5 +177,5 @@
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vcs.png"
     }
   ],
-  "updated": "2026-12-25T02:45:55Z"
+  "updated": "2026-12-25T10:05:01Z"
 }

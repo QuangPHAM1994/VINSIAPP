@@ -1,16 +1,31 @@
-version: 2.1.0
+version: 2.3.0
 files:
-  - url: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.1.0/VSS_Setup_2.1.0.exe
-    sha512: M+RmuPGke+vvDuJTUCEBEGhQE7H7Nq7t5DI2INe7vkkeSj47ovjVHPICsqA5vFZhWa2KyQARbJtAINngkcQ8RQ==
-    size: 123299987
-path: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.1.0/VSS_Setup_2.1.0.exe
-sha512: M+RmuPGke+vvDuJTUCEBEGhQE7H7Nq7t5DI2INe7vkkeSj47ovjVHPICsqA5vFZhWa2KyQARbJtAINngkcQ8RQ==
+  - url: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.3.0/VSS_Setup_2.3.0.exe
+    sha512: QWBD8aPRv5P+HW2uYSYLSiEaArFIDaFIX3h/FumXCX2Wlyim3/fcSJPn2KU7G9dLbcjmvYkSiBLYlNzKirrm8g==
+    size: 123319038
+path: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.3.0/VSS_Setup_2.3.0.exe
+sha512: QWBD8aPRv5P+HW2uYSYLSiEaArFIDaFIX3h/FumXCX2Wlyim3/fcSJPn2KU7G9dLbcjmvYkSiBLYlNzKirrm8g==
 releaseNotes: |
-  VSS 2.1
-  - Cột cấy: thuộc tính Vai trò (cột chống chịu nén, cột treo chịu kéo); có cột chống thì tính thêm trường hợp tĩnh tải chất dần từng tầng, lấy trị bất lợi. Dự án có cột cấy nên tính lại: dầm đỡ có thể cần thép hoặc tiết diện lớn hơn trước.
-  - Kiểm tra lực cắt của cột có kể ảnh hưởng của lực kéo.
-  - Loại cột, dầm, vách, sàn ra khỏi mô hình tính và đưa vào lại (phím KMH, VMH).
-  - Sửa phần sàn vươn ra ngoài dầm bị nhận sai trong mô hình tính.
-  - Sửa phím tắt 3 chữ không ăn, menu chuột phải bị đóng ngay khi mở.
-  - Bỏ dự án mẫu.
-releaseDate: '2026-12-25T02:38:38.678Z'
+  VSS 2.3
+  - Bản vẽ gom theo loại hoặc theo trình tự từng tầng (móng, rồi từng tầng: cột, mặt bằng, dầm, sàn); nút "Đánh số lại" theo thứ tự đang xếp.
+  - Dầm tràn khổ giấy: tự tách một tờ mặt đứng, một tờ mặt cắt. Tờ có sẵn thì dùng nút "Tách mặt đứng / mặt cắt ra 2 tờ".
+  - Xuất DXF: mọi tờ nằm trong Model, mỗi nhóm bản vẽ một hàng; không còn mỗi tờ một layout.
+  - Tệp PDF nhẹ hơn nhiều, hatch là nét thật; logo khung tên tự thu nhỏ khi nhập.
+  - Mỗi tầng có cột đều có mặt bằng định vị cột riêng.
+  - Tỉ lệ bản vẽ nhập tay được (vd 1:60); mặt cắt cột vẽ đúng tỉ lệ mặt cắt đã chọn.
+  - Tên chi tiết ghi đủ ký hiệu mọi cấu kiện giống nhau.
+  - Giằng tường và dầm âm sàn vẽ một mặt cắt, thống kê theo tổng chiều dài.
+  - Dầm chuyển sang âm sàn: tự còn thép lớp dưới và đai rải đều, sửa lại được.
+  - Sàn đổ 2 lần, sàn hạ / nâng cốt có hatch và ghi chú riêng trên mặt bằng.
+  - Sửa tay bản vẽ: kéo được tên hình và dòng tỉ lệ.
+  - Nút chọn cả nhóm liên kết trên thanh nổi.
+  Đã có từ 2.2:
+  - Dầm console có dầm môi: thép dọc kéo ra tới mặt ngoài dầm môi.
+  - Thép gia cường dầm: nút "Kéo hết" nhịp cho từng lớp; gối kề cùng thép thì nối liền thành một thanh.
+  - Kiểm thép dầm xét riêng chiều dài từng lớp gia cường. Dầm có các lớp dài khác nhau nên tính lại: có thể báo thiếu ở chỗ trước đây không báo.
+  - Bước đai lớn hơn giới hạn cấu tạo được báo riêng, không còn ghi là thiếu khả năng chịu lực.
+  - Sửa thép chủ 2 thanh bị ghi tách thành 1+1; bản vẽ dầm có thêm dầm gối và bề rộng gối.
+  - Chỗ dầm âm sàn giao với dầm khác không tính là điểm gia cường (cần thì chọn "Dầm gác" ở bảng Liên kết).
+  - Đánh số cấu kiện giữ đúng ký hiệu đặt tay; thêm ô "Giữ ký hiệu" ở bảng Thuộc tính.
+  - Nút Liên kết / Bỏ liên kết trên thanh nổi khi chọn cấu kiện.
+releaseDate: '2026-12-25T10:01:17.167Z'
