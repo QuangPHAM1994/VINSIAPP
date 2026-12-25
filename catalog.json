@@ -140,19 +140,19 @@
       "tagline": "Mô hình kết cấu BIM, cốt thép, bản vẽ",
       "description": "VINSI STRUCTURE (VSS): mô hình BIM kết cấu, bố trí thép tự động, bộ bản vẽ tự động, thống kê thép và bê tông, phân tích tính toán theo TCVN, trợ lý AI. Cài theo người dùng, không cần quyền Administrator.",
       "hint": null,
-      "version": "2.3.0",
+      "version": "2.4.1",
       "released": "2026-12-25",
       "notes": [
-        "Bản vẽ gom theo loại hoặc theo từng tầng, có nút Đánh số lại; mỗi tầng có cột có mặt bằng định vị cột riêng",
-        "Dầm tràn khổ giấy tự tách tờ mặt đứng và tờ mặt cắt; tỉ lệ bản vẽ nhập tay được",
-        "Xuất DXF đưa mọi tờ vào Model, mỗi nhóm một hàng; PDF nhẹ hơn nhiều",
-        "Sàn đổ 2 lần, sàn hạ / nâng cốt có hatch và ghi chú; giằng tường, dầm âm sàn thống kê theo tổng chiều dài",
-        "Dầm console có dầm môi: thép dọc kéo tới mặt ngoài; thép gia cường dầm có nút Kéo hết nhịp",
-        "Kiểm thép dầm xét riêng chiều dài từng lớp gia cường: dầm có các lớp dài khác nhau nên tính lại, có thể báo thiếu ở chỗ trước đây không báo"
+        "Kết nối AI một nút với Antigravity, Codex, Cursor; ai đã dán cấu hình tay thì bấm Chuyển sang tự động",
+        "Chỉnh sửa ngay trong 3D: căn, offset, cắt / kéo dài, chia, di chuyển, sao chép, xoay, đối xứng, mảng, nối / tách dầm",
+        "Bắt điểm From, đường dóng khi vẽ và kéo; kéo đầu trục thì các trục song song đi theo",
+        "Tải trọng: chỉ trọng lượng bản thân tự có, các tải khác nhập tay (dự án cũ giữ nguyên); tải gió có bảng lực từng tầng, tính theo TCVN 2737",
+        "Tổ hợp tải ghi theo ký hiệu và xếp nhóm",
+        "Hộp cập nhật mới khi mở phần mềm, có danh sách thay đổi"
       ],
-      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.3.0/VSS_Setup_2.3.0.exe",
-      "sha256": "8cc99f62f018f5fb1c56aa6a4d75a448ef8cad5086a1f21a82a0b8fb2ec0be06",
-      "size": 123319038,
+      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.4.1/VSS_Setup_2.4.1.exe",
+      "sha256": "87e22f7d2ba75802accccd3d745f6369940256051fd2b0ab0287ac2d89c3184d",
+      "size": 123340318,
       "uninstallKey": "aab078e1-29f2-5185-981c-96bd56ee1880",
       "exe": null,
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vss.png"
@@ -177,5 +177,5 @@
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vcs.png"
     }
   ],
-  "updated": "2026-12-25T10:05:01Z"
+  "updated": "2026-12-25T14:02:28Z"
 }
