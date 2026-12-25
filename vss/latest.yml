@@ -1,12 +1,23 @@
-version: 2.4.2
+version: 2.4.4
 files:
-  - url: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.4.2/VSS_Setup_2.4.2.exe
-    sha512: mejqE/f3jy63vg2dY1HyCInEVrsMiLUXGMXVfdnVv3OnTIP0zfi9vRY9ZooTIMr2SlwyDJ3Na7UOJKRuI8mS3A==
-    size: 123341917
-path: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.4.2/VSS_Setup_2.4.2.exe
-sha512: mejqE/f3jy63vg2dY1HyCInEVrsMiLUXGMXVfdnVv3OnTIP0zfi9vRY9ZooTIMr2SlwyDJ3Na7UOJKRuI8mS3A==
+  - url: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.4.4/VSS_Setup_2.4.4.exe
+    sha512: 7viSfh6QC6KWyD3Ghu/dAYxv90RUZ2z4Umsb3XpZbxoc8hAgoN3xjzi6V91R54CV8lo/VqA8pZfqcvfz/ks50Q==
+    size: 123344564
+path: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.4.4/VSS_Setup_2.4.4.exe
+sha512: 7viSfh6QC6KWyD3Ghu/dAYxv90RUZ2z4Umsb3XpZbxoc8hAgoN3xjzi6V91R54CV8lo/VqA8pZfqcvfz/ks50Q==
 releaseNotes: |
-  VSS 2.4.2
+  VSS 2.4.4
+  - Dầm âm sàn (đai C) chỉ khi bạn chọn loại này. Dầm loại thường dày bằng sàn nay dùng đai kín và được đưa vào mô hình tính: dự án có dầm kiểu này cần tính lại.
+  - Đổi loại dầm ngay ở bảng Thuộc tính, chọn nhiều dầm đổi một lượt.
+  - Dự án cũ: dầm nằm trong sàn có tên GT, Giằng tường, DAS, Dầm âm được ghi sẵn loại âm sàn. Giằng tường vẽ mới thì tự chọn loại.
+  - Dầm mỏng: cao dưới 150 không còn báo quá bước đai ở chỗ bê tông đủ chịu cắt; cao dưới 200 đề xuất được bước đai 75, 50.
+
+  Đã có từ 2.4.3
+  - Dầm: khả năng chịu cắt đã kể đai gia cường ở cột cấy. Đai cạnh dầm gác vào không cộng, vì dùng để treo phản lực dầm đó.
+  - Dầm: biểu đồ khả năng chịu cắt không còn tụt ở chỗ bước đai lớn hơn quy định. Bước đai quá thưa báo thành dòng riêng, có vạch cam trên biểu đồ.
+  - Tỉ số chịu cắt và thép đề xuất của dầm có thể khác bản trước: nên tính lại dự án cũ.
+
+  Đã có từ 2.4.2
   - Thép tự động cho dầm có thêm mục "Neo, móc, bố trí": kéo suốt hay neo riêng thép dưới, cách neo và chiều dài móc tại gối biên cho lớp trên, lớp dưới.
   - Mô hình tính tự gom trục: cột, dầm lệch nhau không quá 200 mm dùng chung đường trục và nút, hết đoạn gãy khúc, cột xiên. Mô hình vẽ không đổi. Mô men lệch tâm ở chỗ đã gom không được kể; chỉnh ở ô "Gom trục lệch" (0 = tắt). Dự án cũ nên tính lại.
 
@@ -24,4 +35,4 @@ releaseNotes: |
   - Tổ hợp tải ghi theo ký hiệu (TH1: 1,1BT + 1,3HT…), xếp nhóm: tổ hợp bao, trường hợp tải, tổ hợp cường độ, tổ hợp tiêu chuẩn.
   - Hộp cập nhật mới: hiện khi mở phần mềm nếu có bản mới, có danh sách thay đổi, chọn cập nhật hoặc bỏ qua.
   - Đang cô lập cấu kiện mà chép, chia, offset hoặc vẽ thêm thì cấu kiện mới hiện luôn.
-releaseDate: '2026-12-25T14:38:27.960Z'
+releaseDate: '2026-12-25T15:33:38.634Z'

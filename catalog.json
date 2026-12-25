@@ -140,16 +140,18 @@
       "tagline": "Mô hình kết cấu BIM, cốt thép, bản vẽ",
       "description": "VINSI STRUCTURE (VSS): mô hình BIM kết cấu, bố trí thép tự động, bộ bản vẽ tự động, thống kê thép và bê tông, phân tích tính toán theo TCVN, trợ lý AI. Cài theo người dùng, không cần quyền Administrator.",
       "hint": null,
-      "version": "2.4.2",
+      "version": "2.4.4",
       "released": "2026-12-25",
       "notes": [
-        "Mô hình tính tự gom trục: cột, dầm lệch không quá 200 mm dùng chung đường trục; không kể mô men lệch tâm ở chỗ đã gom, dự án cũ nên tính lại",
-        "Ô Gom trục lệch chỉnh mức gom, đặt 0 là tắt",
-        "Thép tự động cho dầm có thêm mục Neo, móc, bố trí: kéo suốt hay neo riêng thép dưới, cách neo và dài móc tại gối biên"
+        "Dầm âm sàn (đai C) chỉ khi bạn chọn loại này; dầm loại thường dày bằng sàn dùng đai kín và được đưa vào mô hình tính, dự án có dầm kiểu này cần tính lại",
+        "Đổi loại dầm ngay ở bảng Thuộc tính, chọn nhiều dầm đổi một lượt",
+        "Dầm mỏng: bớt báo quá bước đai, đề xuất được bước đai 75, 50",
+        "Khả năng chịu cắt đã kể đai gia cường ở cột cấy; tỉ số chịu cắt và thép đề xuất của dầm có thể khác bản trước, nên tính lại dự án cũ",
+        "Bước đai quá thưa báo thành dòng riêng, có vạch cam trên biểu đồ"
       ],
-      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.4.2/VSS_Setup_2.4.2.exe",
-      "sha256": "d8f5af5fc7da0af5ced7c1e735af8b39662d564ad4cb8545f9af0e3d61f3fb32",
-      "size": 123341917,
+      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.4.4/VSS_Setup_2.4.4.exe",
+      "sha256": "eb6ef9f0bea3cc7a1da03becdd42a4c6f292082009f786e2d69f01bfe0086d8d",
+      "size": 123344564,
       "uninstallKey": "aab078e1-29f2-5185-981c-96bd56ee1880",
       "exe": null,
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vss.png"
@@ -174,5 +176,5 @@
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vcs.png"
     }
   ],
-  "updated": "2026-12-25T14:39:41Z"
+  "updated": "2026-12-25T15:36:31Z"
 }
