@@ -1,18 +1,16 @@
-version: 2.0.0
+version: 2.1.0
 files:
-  - url: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.0.0/VSS_Setup_2.0.0.exe
-    sha512: U3g01XjOzRRAiHzmjKDP0S1cGJCAOOWII8iLEFKv33qT4/4k5jvJfcCLhQa83QgytRR7gLBoVrs3pxv4VcaCyw==
-    size: 123285305
-path: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.0.0/VSS_Setup_2.0.0.exe
-sha512: U3g01XjOzRRAiHzmjKDP0S1cGJCAOOWII8iLEFKv33qT4/4k5jvJfcCLhQa83QgytRR7gLBoVrs3pxv4VcaCyw==
+  - url: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.1.0/VSS_Setup_2.1.0.exe
+    sha512: M+RmuPGke+vvDuJTUCEBEGhQE7H7Nq7t5DI2INe7vkkeSj47ovjVHPICsqA5vFZhWa2KyQARbJtAINngkcQ8RQ==
+    size: 123299987
+path: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.1.0/VSS_Setup_2.1.0.exe
+sha512: M+RmuPGke+vvDuJTUCEBEGhQE7H7Nq7t5DI2INe7vkkeSj47ovjVHPICsqA5vFZhWa2KyQARbJtAINngkcQ8RQ==
 releaseNotes: |
-  VSS 2.0
-  - Phân tích, tính toán kết cấu theo TCVN: tải trọng, gió, nội lực, võng, vết nứt, kiểm tra và đề xuất thép dầm, cột, vách, sàn, móng đơn, đài cọc; thuyết minh ba mức.
-  - Mô hình tính riêng dạng thanh và tấm: tự đặt gối, liên kết, chia lưới, tải tập trung, tải đường, tải mặt.
-  - Kết nối AI bên ngoài (Claude Desktop, Claude Code…) để đọc và dựng mô hình.
-  - Trang ghi chú chung tự lập, lấy số liệu từ Thông tin chung của dự án.
-  - Khổ giấy và khung tên mặc định cho cả dự án.
-  - Nối dầm liên tục, tách dầm đơn, thép gia cường riêng từng nhịp.
-  - Đường tham chiếu, ranh giới đất, nhập hai cạnh khi vẽ chữ nhật.
-  - Dự án mới không còn kiểu cấu kiện dựng sẵn; lớp bảo vệ mặc định theo TCVN 5574:2018.
-releaseDate: '2026-12-25T01:15:46.756Z'
+  VSS 2.1
+  - Cột cấy: thuộc tính Vai trò (cột chống chịu nén, cột treo chịu kéo); có cột chống thì tính thêm trường hợp tĩnh tải chất dần từng tầng, lấy trị bất lợi. Dự án có cột cấy nên tính lại: dầm đỡ có thể cần thép hoặc tiết diện lớn hơn trước.
+  - Kiểm tra lực cắt của cột có kể ảnh hưởng của lực kéo.
+  - Loại cột, dầm, vách, sàn ra khỏi mô hình tính và đưa vào lại (phím KMH, VMH).
+  - Sửa phần sàn vươn ra ngoài dầm bị nhận sai trong mô hình tính.
+  - Sửa phím tắt 3 chữ không ăn, menu chuột phải bị đóng ngay khi mở.
+  - Bỏ dự án mẫu.
+releaseDate: '2026-12-25T02:38:38.678Z'

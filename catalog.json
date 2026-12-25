@@ -140,20 +140,19 @@
       "tagline": "Mô hình kết cấu BIM, cốt thép, bản vẽ",
       "description": "VINSI STRUCTURE (VSS): mô hình BIM kết cấu, bố trí thép tự động, bộ bản vẽ tự động, thống kê thép và bê tông, phân tích tính toán theo TCVN, trợ lý AI. Cài theo người dùng, không cần quyền Administrator.",
       "hint": null,
-      "version": "2.0.0",
+      "version": "2.1.0",
       "released": "2026-12-25",
       "notes": [
-        "Phân tích, tính toán kết cấu theo TCVN (tải trọng, gió, nội lực, võng, vết nứt, đề xuất thép, thuyết minh)",
-        "Mô hình tính riêng dạng thanh và tấm",
-        "Kết nối AI bên ngoài (Claude Desktop, Claude Code…) để đọc và dựng mô hình",
-        "Trang ghi chú chung tự lập; khổ giấy, khung tên mặc định cho cả dự án",
-        "Nối dầm liên tục, tách dầm đơn, thép gia cường riêng từng nhịp",
-        "Đường tham chiếu, ranh giới đất, nhập hai cạnh khi vẽ chữ nhật",
-        "Dự án mới không còn kiểu cấu kiện dựng sẵn; lớp bảo vệ mặc định theo TCVN 5574:2018"
+        "Cột cấy: thêm vai trò cột chống / cột treo; dự án có cột cấy nên tính lại (dầm đỡ có thể cần thép hoặc tiết diện lớn hơn)",
+        "Kiểm tra lực cắt của cột có kể ảnh hưởng của lực kéo",
+        "Loại cột, dầm, vách, sàn khỏi mô hình tính và đưa vào lại (phím KMH, VMH)",
+        "Sửa phần sàn vươn ra ngoài dầm bị nhận sai trong mô hình tính",
+        "Sửa phím tắt 3 chữ không ăn, menu chuột phải bị đóng ngay khi mở",
+        "Bỏ dự án mẫu"
       ],
-      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.0.0/VSS_Setup_2.0.0.exe",
-      "sha256": "e94e5aba19c4a233c059ab1413ff3023c9b5a15ed832eaed38aa7620a287d423",
-      "size": 123285305,
+      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.1.0/VSS_Setup_2.1.0.exe",
+      "sha256": "53a203778845da53b33d21b9d738b7696d944f7f0ffea2e68151bf8cc132d989",
+      "size": 123299987,
       "uninstallKey": "aab078e1-29f2-5185-981c-96bd56ee1880",
       "exe": null,
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vss.png"
@@ -178,5 +177,5 @@
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vcs.png"
     }
   ],
-  "updated": "2026-12-25T01:22:31Z"
+  "updated": "2026-12-25T02:45:55Z"
 }
