@@ -1,38 +1,41 @@
-version: 2.4.4
+version: 2.5.0
 files:
-  - url: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.4.4/VSS_Setup_2.4.4.exe
-    sha512: 7viSfh6QC6KWyD3Ghu/dAYxv90RUZ2z4Umsb3XpZbxoc8hAgoN3xjzi6V91R54CV8lo/VqA8pZfqcvfz/ks50Q==
-    size: 123344564
-path: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.4.4/VSS_Setup_2.4.4.exe
-sha512: 7viSfh6QC6KWyD3Ghu/dAYxv90RUZ2z4Umsb3XpZbxoc8hAgoN3xjzi6V91R54CV8lo/VqA8pZfqcvfz/ks50Q==
+  - url: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.5.0/VSS_Setup_2.5.0.exe
+    sha512: DzEAsV12RPOtD0o8Bx/7JAl/LC5XwO1YiarJE7o+qWM4ulLi06hppzDWSCVyiS96QKywh7Qt5knzQZmEUcsuaw==
+    size: 123388653
+path: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.5.0/VSS_Setup_2.5.0.exe
+sha512: DzEAsV12RPOtD0o8Bx/7JAl/LC5XwO1YiarJE7o+qWM4ulLi06hppzDWSCVyiS96QKywh7Qt5knzQZmEUcsuaw==
 releaseNotes: |
-  VSS 2.4.4
-  - Dầm âm sàn (đai C) chỉ khi bạn chọn loại này. Dầm loại thường dày bằng sàn nay dùng đai kín và được đưa vào mô hình tính: dự án có dầm kiểu này cần tính lại.
-  - Đổi loại dầm ngay ở bảng Thuộc tính, chọn nhiều dầm đổi một lượt.
-  - Dự án cũ: dầm nằm trong sàn có tên GT, Giằng tường, DAS, Dầm âm được ghi sẵn loại âm sàn. Giằng tường vẽ mới thì tự chọn loại.
-  - Dầm mỏng: cao dưới 150 không còn báo quá bước đai ở chỗ bê tông đủ chịu cắt; cao dưới 200 đề xuất được bước đai 75, 50.
+  VSS 2.5
+  Bản vẽ
+  - Sửa tay bản vẽ làm lại: tab Sửa tay riêng, bắt điểm đầu, giữa, tâm, giao, vuông góc; thêm kích thước, góc, bán kính, cao độ, độ dốc, ghi chú, đường nét; ẩn được từng nét; chọn nhiều, căn hàng, nhân đôi.
+  - Thêm, bớt điểm trên các chuỗi kích thước dựng sẵn của mặt bằng, mặt đứng.
+  - Chọn nhiều khung trên tờ: sửa thuộc tính chung, căn, chia đều, chuyển tờ, xoá một lượt.
+  - Bảng thống kê thép chia theo từng tầng, trong tầng xếp theo thứ tự bản vẽ; ghi rõ tên cấu kiện, tầng; sàn mỗi tầng gộp một bảng, số hiệu trùng mặt bằng thép sàn.
+  - Mỗi tờ chi tiết ghi thép của cấu kiện nằm ở bảng thống kê nào, tự đổi theo tên bản vẽ. Có nút tìm cấu kiện trong mô hình.
+  - Đặt tên tờ chi tiết dầm theo ký hiệu dầm.
+  - Các mặt cắt dầm trên một hàng đặt theo cao độ thật. Nét gãy mặc định tắt.
+  - Thép trên bản vẽ màu xanh dương, đai trong chi tiết màu xanh lá; lớp thép trong DXF đổi màu theo.
 
-  Đã có từ 2.4.3
-  - Dầm: khả năng chịu cắt đã kể đai gia cường ở cột cấy. Đai cạnh dầm gác vào không cộng, vì dùng để treo phản lực dầm đó.
-  - Dầm: biểu đồ khả năng chịu cắt không còn tụt ở chỗ bước đai lớn hơn quy định. Bước đai quá thưa báo thành dòng riêng, có vạch cam trên biểu đồ.
-  - Tỉ số chịu cắt và thép đề xuất của dầm có thể khác bản trước: nên tính lại dự án cũ.
+  Cốt thép
+  - Đai cột linh hoạt hơn: đai C cách một thanh, hoặc bấm chọn từng thanh trên mặt cắt để đặt đai C, đai kín; có kiểm khoảng cách theo TCVN 5574.
+  - Thép sàn gọn hơn: gộp, bỏ thanh lẻ; lớp trên chạy liền qua gối khi hai ô cùng đường kính, cùng bước.
+  - Thép gia cường lỗ mở đặt ở chính lỗ, chọn từng cạnh.
+  - Giằng tường, dầm âm sàn thống kê theo mét dài, gộp theo ký hiệu. Thép tự động có thêm lựa chọn "Không bố trí".
+  - Khối lượng thép sàn, giằng tường có thể khác bản trước một ít.
 
-  Đã có từ 2.4.2
-  - Thép tự động cho dầm có thêm mục "Neo, móc, bố trí": kéo suốt hay neo riêng thép dưới, cách neo và chiều dài móc tại gối biên cho lớp trên, lớp dưới.
-  - Mô hình tính tự gom trục: cột, dầm lệch nhau không quá 200 mm dùng chung đường trục và nút, hết đoạn gãy khúc, cột xiên. Mô hình vẽ không đổi. Mô men lệch tâm ở chỗ đã gom không được kể; chỉnh ở ô "Gom trục lệch" (0 = tắt). Dự án cũ nên tính lại.
+  Mô hình
+  - Khối xoay 3D làm lại: bấm mặt, cạnh, góc, kéo để xoay tự do, la bàn, nút nhà. View 3D mặc định nhìn song song, đổi sang phối cảnh ở thanh trạng thái.
+  - Thép trong 3D bo cong đúng bán kính uốn.
+  - Sửa biên sàn, lỗ mở (BB): thêm, dời, bớt điểm.
+  - Móng băng, móng đơn, đài cọc: nhập kích thước theo hình minh hoạ; móng băng có Đảo bên cánh.
+  - Đường tham chiếu dài vô tận; bắt điểm From có vuông góc, khoá hướng; sao chép liên tục.
+  - Mở phần mềm luôn là dự án trống; việc chưa lưu nằm ở danh sách riêng.
+  - Cây dự án không còn nhảy về đầu khi thu gọn, mở rộng.
 
-  Đã có từ 2.4.1
-  - Kết nối AI một nút với Antigravity, Codex, Cursor: không phải dán cấu hình, không cần cài Node.js; đổi mã truy cập hay cổng không phải kết nối lại. Ai đã dán cấu hình tay thì bấm "Chuyển sang tự động".
+  Tính toán
+  - Hiện giá trị phản lực gối trên mô hình (gõ PLG) và trong bảng kết quả.
+  - Biểu đồ khả năng chịu cắt của dầm bằng nhau trong từng đoạn đai.
 
-  Từ bản 2.4
-  - Chỉnh sửa ngay trong 3D: Căn, Offset, Cắt / Kéo dài, Chia, Di chuyển, Sao chép, Xoay, Đối xứng, Mảng, Nối / Tách dầm. Bắt được góc cột, góc dầm ở mọi cao độ; Tab đổi sang cấu kiện nằm sau.
-  - Phím Space trong 3D: xoay 90° cấu kiện đang chọn.
-  - Bắt điểm From (gõ FR, như AutoCAD): bấm điểm tham chiếu rồi nhập độ lệch X, Y. Dùng cho mọi lệnh đang chờ bấm điểm.
-  - Đường dóng khi vẽ và kéo: thẳng hàng với trục, cột, dầm, vách, sàn xung quanh; giữ Alt để tắt.
-  - Kéo đầu một trục thì các trục song song đi theo cho bong bóng thẳng hàng; giữ Shift để kéo riêng trục đó.
-  - Tải trọng: chỉ trọng lượng bản thân tự có, các tải khác nhập tay. Dự án cũ giữ nguyên số liệu và kết quả. Tải gió có bảng lực từng tầng, có nút tính theo TCVN 2737 rồi điền vào bảng.
-  - Danh sách chọn loại tải cần hiện, có Chọn hết / Bỏ hết.
-  - Tổ hợp tải ghi theo ký hiệu (TH1: 1,1BT + 1,3HT…), xếp nhóm: tổ hợp bao, trường hợp tải, tổ hợp cường độ, tổ hợp tiêu chuẩn.
-  - Hộp cập nhật mới: hiện khi mở phần mềm nếu có bản mới, có danh sách thay đổi, chọn cập nhật hoặc bỏ qua.
-  - Đang cô lập cấu kiện mà chép, chia, offset hoặc vẽ thêm thì cấu kiện mới hiện luôn.
-releaseDate: '2026-12-25T15:33:38.634Z'
+  Dự án cũ: khi mở lần đầu, bảng thống kê được chia lại theo tầng nên số tờ có thể đổi; nên xem lại bộ bản vẽ trước khi in.
+releaseDate: '2026-12-31T01:56:28.079Z'
