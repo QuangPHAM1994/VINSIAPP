@@ -139,18 +139,17 @@
       "tagline": "Mô hình kết cấu BIM, cốt thép, bản vẽ",
       "description": "VINSI STRUCTURE (VSS): mô hình BIM kết cấu, bố trí thép tự động, bộ bản vẽ tự động, thống kê thép và bê tông, phân tích tính toán theo TCVN, trợ lý AI. Cài theo người dùng, không cần quyền Administrator.",
       "hint": null,
-      "version": "2.5.0",
+      "version": "2.5.1",
       "released": "2026-12-31",
       "notes": [
-        "Sửa tay bản vẽ làm lại: tab riêng, bắt điểm, thêm kích thước và ghi chú, chọn nhiều, căn hàng",
-        "Bảng thống kê thép chia theo từng tầng; dự án cũ mở lần đầu có thể đổi số tờ, nên xem lại bộ bản vẽ trước khi in",
-        "Đai cột linh hoạt hơn (đai C cách một thanh hoặc chọn từng thanh); thép sàn gọn hơn; khối lượng thép sàn, giằng tường có thể khác bản trước một ít",
-        "Khối xoay 3D làm lại, thép 3D bo đúng bán kính uốn; sửa biên sàn, lỗ mở; nhập móng theo hình minh hoạ",
-        "Hiện phản lực gối trên mô hình và trong bảng kết quả"
+        "Số hiệu, ký hiệu thép đổi sang màu tím; bỏ chọn màu khi in thì PDF ra đen trắng",
+        "Chia được bảng thống kê của một cấu kiện dài, phần không đủ chỗ tự sang tờ mới",
+        "Xếp bản vẽ chi tiết theo số thứ tự cấu kiện",
+        "Sửa tay: kéo được bảng ghi chú loại sàn; kích thước thêm tay cùng bề rộng chữ với kích thước dựng sẵn"
       ],
-      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.5.0/VSS_Setup_2.5.0.exe",
-      "sha256": "0dd884e0d7f6782e4a39eb27164ca2c5f3d0dc85ac702fdaeef867c8e565d587",
-      "size": 123388653,
+      "setupUrl": "https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.5.1/VSS_Setup_2.5.1.exe",
+      "sha256": "6ef88487f10c4e56fa1cc9d3f1eff38fff9f84ffe21c8700f3b8b7235604f62c",
+      "size": 123391032,
       "uninstallKey": "aab078e1-29f2-5185-981c-96bd56ee1880",
       "exe": null,
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vss.png"
@@ -175,5 +174,5 @@
       "iconUrl": "https://raw.githubusercontent.com/QuangPHAM1994/VINSIAPP/main/icons/vcs.png"
     }
   ],
-  "updated": "2026-12-31T02:06:08Z"
+  "updated": "2026-12-31T07:20:41Z"
 }

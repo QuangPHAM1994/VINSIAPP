@@ -1,12 +1,20 @@
-version: 2.5.0
+version: 2.5.1
 files:
-  - url: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.5.0/VSS_Setup_2.5.0.exe
-    sha512: DzEAsV12RPOtD0o8Bx/7JAl/LC5XwO1YiarJE7o+qWM4ulLi06hppzDWSCVyiS96QKywh7Qt5knzQZmEUcsuaw==
-    size: 123388653
-path: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.5.0/VSS_Setup_2.5.0.exe
-sha512: DzEAsV12RPOtD0o8Bx/7JAl/LC5XwO1YiarJE7o+qWM4ulLi06hppzDWSCVyiS96QKywh7Qt5knzQZmEUcsuaw==
+  - url: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.5.1/VSS_Setup_2.5.1.exe
+    sha512: 8Oi2sGNPrAQlSypTWWtdSPq1VbJDUoNTPlAirvit8fDBGONq88PRx/0mwsRGWg4J7OYPtVmwqYE08Z4fCap1dg==
+    size: 123391032
+path: https://github.com/QuangPHAM1994/VINSIAPP/releases/download/vss-v2.5.1/VSS_Setup_2.5.1.exe
+sha512: 8Oi2sGNPrAQlSypTWWtdSPq1VbJDUoNTPlAirvit8fDBGONq88PRx/0mwsRGWg4J7OYPtVmwqYE08Z4fCap1dg==
 releaseNotes: |
-  VSS 2.5
+  VSS 2.5.1
+  Mới trong 2.5.1
+  - Số hiệu, ký hiệu thép (2Ø18, Ø6a200) đổi sang màu tím, không lẫn với thanh thép xanh dương.
+  - Bỏ chọn màu trong hộp In / xuất PDF thì tệp PDF cũng ra đen trắng.
+  - Chia được bảng thống kê của một cấu kiện dài (sàn cả tầng); không đủ chỗ thì phần sau tự sang tờ mới.
+  - Xếp bản vẽ chi tiết theo số thứ tự cấu kiện: nút mới cạnh Theo loại / Theo tầng. Tờ có nhiều cấu kiện lấy số đầu tiên.
+  - Sửa tay: kéo được bảng ghi chú loại sàn, bấm vào ô ký hiệu để kéo cả bảng.
+  - Kích thước thêm tay có bề rộng chữ giống kích thước dựng sẵn.
+
   Bản vẽ
   - Sửa tay bản vẽ làm lại: tab Sửa tay riêng, bắt điểm đầu, giữa, tâm, giao, vuông góc; thêm kích thước, góc, bán kính, cao độ, độ dốc, ghi chú, đường nét; ẩn được từng nét; chọn nhiều, căn hàng, nhân đôi.
   - Thêm, bớt điểm trên các chuỗi kích thước dựng sẵn của mặt bằng, mặt đứng.
@@ -38,4 +46,4 @@ releaseNotes: |
   - Biểu đồ khả năng chịu cắt của dầm bằng nhau trong từng đoạn đai.
 
   Dự án cũ: khi mở lần đầu, bảng thống kê được chia lại theo tầng nên số tờ có thể đổi; nên xem lại bộ bản vẽ trước khi in.
-releaseDate: '2026-12-31T01:56:28.079Z'
+releaseDate: '2026-12-31T06:16:29.090Z'
